@@ -1,0 +1,20 @@
+# Code ownership — reviews required for PRs touching these paths.
+# Syntax: <pattern> <@owner1> <@owner2>
+
+# Catch-all: primary maintainer
+*                              @tribalnotes
+
+# Security-critical paths — additional review
+/SECURITY.md                   @tribalnotes
+/.github/workflows/            @tribalnotes
+/Dockerfile*                   @tribalnotes
+/docker-compose*.yml           @tribalnotes
+/render.yaml                   @tribalnotes
+/.env*                         @tribalnotes
+
+# Compliance engine (agents only)
+/core/compliance/              @tribalnotes
+/core/audit/                   @tribalnotes
+
+# Frontend design system
+/packages/ui/                  @tribalnotes
